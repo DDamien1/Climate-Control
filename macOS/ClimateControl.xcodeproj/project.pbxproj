@@ -1,0 +1,50 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+  03760AD8174C84BC12EE48E2 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClimateControl.swift; sourceTree = "<group>"; };
+  CB7F14F488AA006D84FF7C35 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensiboCore.swift; sourceTree = "<group>"; };
+  E99D306419F0F0D039451D9E = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetCredential.swift; sourceTree = "<group>"; };
+  994488ED232F391C36386DB5 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClimateWidget.swift; sourceTree = "<group>"; };
+  68E77A9D7BC78A97D4F4E27B = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+  7AA6D5170AEBF251774A082E = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = WidgetInfo.plist; sourceTree = "<group>"; };
+  FC4A03E29BFA73E9B30E053F = { isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Widget.entitlements; sourceTree = "<group>"; };
+  9F5C3466874138283FB416C4 = { isa = PBXFileReference; lastKnownFileType = image.icns; path = ClimateControl.icns; sourceTree = "<group>"; };
+  B6CDB6E5D160E013280D3C68 = { isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Climate Control.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+  4C47665D1BA4105DF9684DC4 = { isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ClimateWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+  FBDC4F23F93125BBEEAE800C = { isa = PBXGroup; children = (B6CDB6E5D160E013280D3C68, 4C47665D1BA4105DF9684DC4, ); name = Products; sourceTree = "<group>"; };
+  B28B7AF69320201D1CF206EB = { isa = PBXGroup; children = (03760AD8174C84BC12EE48E2, CB7F14F488AA006D84FF7C35, E99D306419F0F0D039451D9E, 994488ED232F391C36386DB5, 68E77A9D7BC78A97D4F4E27B, 7AA6D5170AEBF251774A082E, FC4A03E29BFA73E9B30E053F, 9F5C3466874138283FB416C4, FBDC4F23F93125BBEEAE800C, ); sourceTree = "<group>"; };
+  30FBE8E527E88BAA738F53B7 = { isa = PBXBuildFile; fileRef = 03760AD8174C84BC12EE48E2; };
+  22B7AE26878998E6F007B934 = { isa = PBXBuildFile; fileRef = CB7F14F488AA006D84FF7C35; };
+  150CBD5032678C26023BCD21 = { isa = PBXBuildFile; fileRef = E99D306419F0F0D039451D9E; };
+  3BE5C704148406E58FE0AB5F = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (30FBE8E527E88BAA738F53B7, 22B7AE26878998E6F007B934, 150CBD5032678C26023BCD21, ); runOnlyForDeploymentPostprocessing = 0; };
+  5B9773D84493B3D713DB9AC0 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+  C1C7B6AF9D97915174E282AD = { isa = PBXBuildFile; fileRef = CB7F14F488AA006D84FF7C35; };
+  6D68B7EC4416F6EE047D48E4 = { isa = PBXBuildFile; fileRef = E99D306419F0F0D039451D9E; };
+  6E6D0277B2001A8182620B2A = { isa = PBXBuildFile; fileRef = 994488ED232F391C36386DB5; };
+  891ED261CEA058CDEDC512FE = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (C1C7B6AF9D97915174E282AD, 6D68B7EC4416F6EE047D48E4, 6E6D0277B2001A8182620B2A, ); runOnlyForDeploymentPostprocessing = 0; };
+  FECEEADB2ECFD0040C24F686 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+  74C2431FE30C4A47C8443B80 = { isa = PBXBuildFile; fileRef = 9F5C3466874138283FB416C4; };
+  B681E6ECC54B86FE775FEC3C = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (74C2431FE30C4A47C8443B80, ); runOnlyForDeploymentPostprocessing = 0; };
+  8364DC35DCB22C5764B93399 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+  5457AB9FB521F7F7EF0268A3 = { isa = PBXBuildFile; fileRef = 4C47665D1BA4105DF9684DC4; settings = { ATTRIBUTES = (RemoveHeadersOnCopy, CodeSignOnCopy, ); }; };
+  F0AB04EE052351C80F3286E9 = { isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = ""; dstSubfolderSpec = 13; files = (5457AB9FB521F7F7EF0268A3, ); name = "Embed App Extensions"; runOnlyForDeploymentPostprocessing = 0; };
+  D799BAE6088A90139B415FCC = { isa = PBXContainerItemProxy; containerPortal = 98F54143AB4E86B28C3AFEE0; proxyType = 1; remoteGlobalIDString = A5A0AA9F4FB5BC8D9254438A; remoteInfo = ClimateWidget; };
+  DE58E2B17C19600779694943 = { isa = PBXTargetDependency; target = A5A0AA9F4FB5BC8D9254438A; targetProxy = D799BAE6088A90139B415FCC; };
+  29C7B681C8D62CBAC94D51C0 = { isa = PBXNativeTarget; buildConfigurationList = 9EA62D25DFD1EFBA21F6DE7B; buildPhases = (3BE5C704148406E58FE0AB5F, 5B9773D84493B3D713DB9AC0, B681E6ECC54B86FE775FEC3C, F0AB04EE052351C80F3286E9, ); buildRules = (); dependencies = (DE58E2B17C19600779694943, ); name = ClimateControl; productName = "Climate Control"; productReference = B6CDB6E5D160E013280D3C68; productType = "com.apple.product-type.application"; };
+  A5A0AA9F4FB5BC8D9254438A = { isa = PBXNativeTarget; buildConfigurationList = 5E733EA2C91A646BD263FFDF; buildPhases = (891ED261CEA058CDEDC512FE, FECEEADB2ECFD0040C24F686, 8364DC35DCB22C5764B93399, ); buildRules = (); dependencies = (); name = ClimateWidget; productName = ClimateWidget; productReference = 4C47665D1BA4105DF9684DC4; productType = "com.apple.product-type.app-extension"; };
+  877A6BA951A2EA0025A2ABE8 = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 14.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "-"; DEVELOPMENT_TEAM = ""; CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO; ENABLE_HARDENED_RUNTIME = NO; CURRENT_PROJECT_VERSION = 7; MARKETING_VERSION = 1.2.2; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; DEBUG_INFORMATION_FORMAT = dwarf; }; name = Debug; };
+  959134B361DD7E21ADEA3164 = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 14.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "-"; DEVELOPMENT_TEAM = ""; CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO; ENABLE_HARDENED_RUNTIME = NO; CURRENT_PROJECT_VERSION = 7; MARKETING_VERSION = 1.2.2; SWIFT_OPTIMIZATION_LEVEL = "-O"; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; }; name = Release; };
+  247BF104A9AD002C539DA531 = { isa = XCConfigurationList; buildConfigurations = (877A6BA951A2EA0025A2ABE8, 959134B361DD7E21ADEA3164, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  3CF6A4F2E05B3AAE7E2CBFEE = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_BUNDLE_IDENTIFIER = com.nox.climatecontrol.mac; PRODUCT_NAME = "Climate Control"; INFOPLIST_FILE = Info.plist; GENERATE_INFOPLIST_FILE = NO; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks", ); SKIP_INSTALL = NO; }; name = Debug; };
+  23FB2CAEB38545C3793097DD = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_BUNDLE_IDENTIFIER = com.nox.climatecontrol.mac; PRODUCT_NAME = "Climate Control"; INFOPLIST_FILE = Info.plist; GENERATE_INFOPLIST_FILE = NO; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks", ); SKIP_INSTALL = NO; }; name = Release; };
+  9EA62D25DFD1EFBA21F6DE7B = { isa = XCConfigurationList; buildConfigurations = (3CF6A4F2E05B3AAE7E2CBFEE, 23FB2CAEB38545C3793097DD, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  F4B7E5BA8E58CF01A465BB80 = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_BUNDLE_IDENTIFIER = com.nox.climatecontrol.mac.ClimateWidgetLocal; PRODUCT_NAME = ClimateWidget; INFOPLIST_FILE = WidgetInfo.plist; GENERATE_INFOPLIST_FILE = NO; CODE_SIGN_ENTITLEMENTS = Widget.entitlements; APPLICATION_EXTENSION_API_ONLY = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = WIDGET_EXTENSION; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks", "@executable_path/../../../../Frameworks", ); SKIP_INSTALL = YES; }; name = Debug; };
+  4EB605AD2E4EE7316ACCD6DD = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_BUNDLE_IDENTIFIER = com.nox.climatecontrol.mac.ClimateWidgetLocal; PRODUCT_NAME = ClimateWidget; INFOPLIST_FILE = WidgetInfo.plist; GENERATE_INFOPLIST_FILE = NO; CODE_SIGN_ENTITLEMENTS = Widget.entitlements; APPLICATION_EXTENSION_API_ONLY = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = WIDGET_EXTENSION; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks", "@executable_path/../../../../Frameworks", ); SKIP_INSTALL = YES; }; name = Release; };
+  5E733EA2C91A646BD263FFDF = { isa = XCConfigurationList; buildConfigurations = (F4B7E5BA8E58CF01A465BB80, 4EB605AD2E4EE7316ACCD6DD, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  98F54143AB4E86B28C3AFEE0 = { isa = PBXProject; attributes = { BuildIndependentTargetsInParallel = YES; LastSwiftUpdateCheck = 1530; LastUpgradeCheck = 1530; TargetAttributes = { 29C7B681C8D62CBAC94D51C0 = { CreatedOnToolsVersion = 15.3; }; A5A0AA9F4FB5BC8D9254438A = { CreatedOnToolsVersion = 15.3; }; }; }; buildConfigurationList = 247BF104A9AD002C539DA531; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, ); mainGroup = B28B7AF69320201D1CF206EB; productRefGroup = FBDC4F23F93125BBEEAE800C; projectDirPath = ""; projectRoot = ""; targets = (29C7B681C8D62CBAC94D51C0, A5A0AA9F4FB5BC8D9254438A, ); };
+ };
+ rootObject = 98F54143AB4E86B28C3AFEE0;
+}

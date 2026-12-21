@@ -1,0 +1,369 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "UUID": "com.nox.climatecontrol",
+  "Name": "Climate Control",
+  "Version": "1.1.0.0",
+  "Author": "Nox",
+  "Category": "Climate Control",
+  "CategoryIcon": "images/category",
+  "Icon": "images/plugin",
+  "CodePath": "plugin.js",
+  "Description": "Pilotage et relevés locaux de Climate Control Neon Arcade.",
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Nodejs": {
+    "Version": "24"
+  },
+  "Actions": [
+    {
+      "Name": "Marche / arrêt",
+      "UUID": "com.nox.climatecontrol.toggle",
+      "Icon": "images/toggle-list",
+      "Tooltip": "Marche / arrêt via Climate Control",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/toggle",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "TitleColor": "#ffffff",
+          "ShowTitle": true
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Allumer",
+      "UUID": "com.nox.climatecontrol.on",
+      "Icon": "images/on-list",
+      "Tooltip": "Allumer via Climate Control",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/on",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "TitleColor": "#ffffff",
+          "ShowTitle": true
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Éteindre",
+      "UUID": "com.nox.climatecontrol.off",
+      "Icon": "images/off-list",
+      "Tooltip": "Éteindre via Climate Control",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/off",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "TitleColor": "#ffffff",
+          "ShowTitle": true
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Chauffage",
+      "UUID": "com.nox.climatecontrol.heat",
+      "Icon": "images/heat-list",
+      "Tooltip": "Chauffage via Climate Control",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/heat",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "TitleColor": "#ffffff",
+          "ShowTitle": true
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Climatisation",
+      "UUID": "com.nox.climatecontrol.cool",
+      "Icon": "images/cool-list",
+      "Tooltip": "Climatisation via Climate Control",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/cool",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "TitleColor": "#ffffff",
+          "ShowTitle": true
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Augmenter la consigne",
+      "UUID": "com.nox.climatecontrol.up",
+      "Icon": "images/up-list",
+      "Tooltip": "Augmenter la consigne via Climate Control",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/up",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "TitleColor": "#ffffff",
+          "ShowTitle": true
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Diminuer la consigne",
+      "UUID": "com.nox.climatecontrol.down",
+      "Icon": "images/down-list",
+      "Tooltip": "Diminuer la consigne via Climate Control",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/down",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "TitleColor": "#ffffff",
+          "ShowTitle": true
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Ventilation",
+      "UUID": "com.nox.climatecontrol.fan",
+      "Icon": "images/fan-list",
+      "Tooltip": "Ventilation via Climate Control",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/fan",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "TitleColor": "#ffffff",
+          "ShowTitle": true
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Déshumidification",
+      "UUID": "com.nox.climatecontrol.dry",
+      "Icon": "images/dry-list",
+      "Tooltip": "Déshumidification via Climate Control",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/dry",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "TitleColor": "#ffffff",
+          "ShowTitle": true
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Automatique",
+      "UUID": "com.nox.climatecontrol.auto",
+      "Icon": "images/auto-list",
+      "Tooltip": "Automatique via Climate Control",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/auto",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "TitleColor": "#ffffff",
+          "ShowTitle": true
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Température ambiante",
+      "UUID": "com.nox.climatecontrol.temperature",
+      "Icon": "images/temperature-list",
+      "Tooltip": "Température ambiante via Climate Control",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/temperature",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "TitleColor": "#ffffff",
+          "ShowTitle": true
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Humidité",
+      "UUID": "com.nox.climatecontrol.humidity",
+      "Icon": "images/humidity-list",
+      "Tooltip": "Humidité via Climate Control",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/humidity",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "TitleColor": "#ffffff",
+          "ShowTitle": true
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Basculer chaud / froid",
+      "UUID": "com.nox.climatecontrol.heatcool",
+      "Icon": "images/heatcool-list",
+      "Tooltip": "Basculer chaud / froid via Climate Control",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/heatcool",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "TitleColor": "#ffffff",
+          "ShowTitle": true
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Ventilation faible",
+      "UUID": "com.nox.climatecontrol.fan-low",
+      "Icon": "images/fan-low-list",
+      "Tooltip": "Ventilation faible via Climate Control",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/fan-low",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "TitleColor": "#ffffff",
+          "ShowTitle": true
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Ventilation moyenne",
+      "UUID": "com.nox.climatecontrol.fan-medium",
+      "Icon": "images/fan-medium-list",
+      "Tooltip": "Ventilation moyenne via Climate Control",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/fan-medium",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "TitleColor": "#ffffff",
+          "ShowTitle": true
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Ventilation forte",
+      "UUID": "com.nox.climatecontrol.fan-high",
+      "Icon": "images/fan-high-list",
+      "Tooltip": "Ventilation forte via Climate Control",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/fan-high",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "TitleColor": "#ffffff",
+          "ShowTitle": true
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Vitesse de ventilation automatique",
+      "UUID": "com.nox.climatecontrol.fan-auto",
+      "Icon": "images/fan-auto-list",
+      "Tooltip": "Vitesse de ventilation automatique via Climate Control",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/fan-auto",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "TitleColor": "#ffffff",
+          "ShowTitle": true
+        }
+      ],
+      "SupportedInMultiActions": false
+    },
+    {
+      "Name": "Changer la vitesse de ventilation",
+      "UUID": "com.nox.climatecontrol.fan-cycle",
+      "Icon": "images/fan-cycle-list",
+      "Tooltip": "Changer la vitesse de ventilation via Climate Control",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "images/fan-cycle",
+          "TitleAlignment": "bottom",
+          "FontSize": 12,
+          "TitleColor": "#ffffff",
+          "ShowTitle": true
+        }
+      ],
+      "SupportedInMultiActions": false
+    }
+  ]
+}

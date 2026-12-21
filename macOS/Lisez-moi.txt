@@ -1,0 +1,54 @@
+CLIMATE CONTROL — MACOS NEON ARCADE 1.2.2
+Widget natif statique + service local authentifié
+
+Cette version change l'identité de l'extension et revient à StaticConfiguration,
+dont l'affichage avait déjà fonctionné. Pas de menu Edit Widget individuel :
+le code local est enregistré directement dans le conteneur du nouveau widget.
+La clé API Sensibo reste exclusivement dans le Trousseau de l'app principale.
+
+INSTALLER
+1. Retirer l'ancien widget du bureau ; quitter Climate Control via le flocon.
+2. Décompresser le ZIP dans un nouveau dossier.
+3. Terminal : taper bash + espace, glisser Construire.command, Entrée.
+4. Installer le DMG généré dans Applications (remplacer). Éjecter le DMG.
+5. Ouvrir Climate Control. Enregistrer l'extension native si nécessaire :
+   pluginkit -a "/Applications/Climate Control.app/Contents/PlugIns/ClimateWidget.appex"
+   Pour vérifier l'identité de la nouvelle extension :
+   pluginkit -m -v -i com.nox.climatecontrol.mac.ClimateWidgetLocal
+
+ASSOCIER
+1. Dans la galerie, ajouter le nouveau widget Climate Control · Local.
+   Tant qu'il n'est pas associé, il doit afficher un message explicite.
+2. Dans Climate Control, sélectionner l'appareil réel, puis cliquer
+   Activer / associer.
+3. Si le service local fonctionne et si l'app peut écrire dans le conteneur
+   du widget, l'association se fait directement et le widget s'actualise.
+   Le bouton copie aussi le code local (pas la clé Sensibo).
+4. Si l'association automatique échoue, utilise le script Associer.command :
+   clique d'abord sur Activer / associer puis, sans rien copier d'autre,
+   tape bash + espace dans Terminal et glisse Associer.command, Entrée.
+   Le script ne lit que le code local du presse-papiers et crée un fichier
+   dans le conteneur de CE widget. Il refuse un code au format incorrect.
+   Si le système bloque l'accès au conteneur, ne désactive pas ses protections.
+5. Si nécessaire, retire et ajoute de nouveau le nouveau widget.
+6. Active le démarrage auto si souhaité. Ferme la fenêtre principale sans
+   quitter le processus de la barre des menus.
+
+SÉCURITÉ
+Le serveur écoute uniquement sur 127.0.0.1:49179. Chaque requête et réponse
+est authentifiée par HMAC-SHA256 ; nonce et date limitent les rejeux.
+Le code local de 256 bits est révocable, indépendant de la clé Sensibo et
+protégé dans le Trousseau côté hôte et dans le conteneur privé du widget,
+fichier avec droits 0600, dossier 0700. Ne partage jamais ce code.
+Révoquer arrête le service et invalide ce code ; une nouvelle association
+est alors nécessaire. La clé Sensibo n'est jamais transmise au widget.
+Ne donne pas Full Disk Access au programme ou au Terminal.
+Le service doit rester lancé pour contrôler la clim même si la fenêtre
+principale est fermée ; le démarrage automatique peut être activé séparément.
+
+DIAGNOSTIC
+Ce build et ses scripts ont été vérifiés statiquement sous Linux.
+Il faut valider sur ton Mac la compilation, la reconnaissance du nouveau
+bundle et l'accès à son conteneur privé, ainsi que l'exécution des commandes.
+Le DMG est signé ad hoc pour usage local, pas notarifié.
+Les versions Windows et Stream Deck sont inchangées.

@@ -1,0 +1,26 @@
+CLIMATE CONTROL 2.4 — Commandes directes du widget de bureau
+
+NOUVEAUTÉ : le widget possède trois commandes supplémentaires :
+- Chaud : passe directement en chauffage et met en évidence le mode sélectionné.
+- Froid : passe directement en climatisation.
+- Vitesse : ouvre le menu des vitesses prises en charge pour le mode actuel.
+  Le bouton affiche le niveau en cours et permet de choisir faible, moyenne,
+  forte ou automatique si ces niveaux sont proposés par le climatiseur.
+
+Le climatiseur doit être allumé. Les modes et vitesses non disponibles ne
+peuvent pas être sélectionnés. Les boutons suivent l'état réellement renvoyé
+par Sensibo après chaque commande. La hauteur du widget est légèrement
+augmentée pour loger les trois nouveaux boutons ; le style verre reste identique.
+Le widget reste dans l'ordre normal des fenêtres Windows, pas toujours au-dessus.
+
+INSTALLATION
+1. Quitte complètement Climate Control depuis la zone de notification.
+2. Décompresse tous les fichiers de cette archive et lance Installer.cmd.
+3. Clique sur Widget dans l'application pour afficher ses nouvelles commandes.
+4. Si nécessaire, Revenir_V23.cmd restaure l'exécutable précédent.
+
+Aucun changement du plugin Stream Deck, des raccourcis, ni de la fenêtre
+principale. La clé, les réglages, les profils et les mesures sont conservés.
+Les commandes Stream Deck de la V2.3 restent compatibles.
+Vérifications statiques effectuées ; le rendu et la compilation Windows ainsi
+que le pilotage réel sont à confirmer sur ton PC.

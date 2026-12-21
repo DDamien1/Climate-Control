@@ -1,0 +1,38 @@
+# Personal credentials and local state
+.env
+.env.*
+!.env.example
+**/key.bin
+**/settings.json
+**/history*.json
+**/status.json
+**/pairing.code
+**/Compilation.log
+**/*.log
+**/*.key
+**/*.pem
+**/*.p12
+**/*.mobileprovision
+**/*.provisionprofile
+# Build outputs
+**/bin/
+**/obj/
+**/dist/
+**/build/
+**/DerivedData/
+**/*.exe
+**/*.dll
+**/*.pdb
+**/*.dmg
+**/*.app/
+**/*.appex/
+**/*.zip
+**/*.icns
+**/*.streamDeckPlugin
+# Editor and OS
+.DS_Store
+Thumbs.db
+.vs/
+**/*.user
+**/xcuserdata/
+**/*.xcuserstate
